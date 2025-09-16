@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Your Name — Portfolio</title>
+    <meta name="description" content="Portfolio of Your Name: developer/designer showcasing skills, projects, and experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#home" class="brand" aria-label="Go to start">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span class="brand-text">Your Name</span>
+            </a>
+            <nav class="nav" aria-label="Primary">
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-list" id="navMenu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="theme-li">
+                        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="hero" aria-label="Hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">Hello, I’m</p>
+                    <h1>Your Name</h1>
+                    <p class="subtitle">Frontend Developer • UI Engineer • Problem Solver</p>
+                    <div class="cta-row">
+                        <a class="btn primary" href="#projects">View Projects</a>
+                        <a class="btn ghost" href="#contact">Contact Me</a>
+                    </div>
+                    <ul class="socials" aria-label="Social links">
+                        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+                        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+                    </ul>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="orb"></div>
+                    <div class="grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container two-col">
+                <div>
+                    <h2>About</h2>
+                    <p>I build fast, accessible, and delightful web experiences. I care about clean architecture, design systems, and shipping quality software.</p>
+                </div>
+                <div>
+                    <ul class="details">
+                        <li><strong>Location:</strong> Your City, Country</li>
+                        <li><strong>Role:</strong> Frontend Engineer</li>
+                        <li><strong>Interests:</strong> Web performance, DX, design systems</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section alt">
+            <div class="container">
+                <h2>Skills</h2>
+                <ul class="skills-grid">
+                    <li>HTML5</li>
+                    <li>CSS3 / Sass</li>
+                    <li>JavaScript / TypeScript</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Accessibility</li>
+                    <li>Testing</li>
+                    <li>Performance</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Projects</h2>
+                    <a class="link" href="#">See all</a>
+                </div>
+                <div class="projects-grid">
+                    <article class="card">
+                        <div class="card-media" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3>Project One</h3>
+                            <p>Short description highlighting value and tech stack.</p>
+                            <div class="tags">
+                                <span>React</span><span>TypeScript</span><span>API</span>
+                            </div>
+                            <div class="card-actions">
+                                <a class="btn sm" href="#">Live</a>
+                                <a class="btn sm ghost" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3>Project Two</h3>
+                            <p>Short description highlighting value and tech stack.</p>
+                            <div class="tags">
+                                <span>Node</span><span>Express</span><span>Postgres</span>
+                            </div>
+                            <div class="card-actions">
+                                <a class="btn sm" href="#">Live</a>
+                                <a class="btn sm ghost" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3>Project Three</h3>
+                            <p>Short description highlighting value and tech stack.</p>
+                            <div class="tags">
+                                <span>Design System</span><span>Storybook</span>
+                            </div>
+                            <div class="card-actions">
+                                <a class="btn sm" href="#">Live</a>
+                                <a class="btn sm ghost" href="#">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section alt">
+            <div class="container">
+                <h2>Experience</h2>
+                <ul class="timeline">
+                    <li>
+                        <div class="time">2023 — Present</div>
+                        <div class="content">
+                            <h3>Senior Frontend Engineer, Company</h3>
+                            <p>Led feature squads, improved Core Web Vitals, and mentored engineers.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="time">2021 — 2023</div>
+                        <div class="content">
+                            <h3>Frontend Engineer, Startup</h3>
+                            <p>Built design system, shipped app-wide dark mode, increased conversions.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container two-col">
+                <div>
+                    <h2>Contact</h2>
+                    <p>Want to collaborate or have a role in mind? Let’s talk.</p>
+                    <a class="btn" href="mailto:you@example.com?subject=Hello%20from%20your%20portfolio">Email Me</a>
+                </div>
+                <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain" onsubmit="return window.app && app.onContactSubmit(event)">
+                    <label>
+                        <span>Name</span>
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        <span>Message</span>
+                        <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+                    </label>
+                    <button type="submit" class="btn primary">Send</button>
+                    <p class="form-note">Submits via your mail client. Replace with a backend if needed.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    
+</body>
+</html>
+
+
